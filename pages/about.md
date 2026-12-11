@@ -5,7 +5,7 @@ permalink: /about.html
 # include CollectionBuilder info at bottom
 credits: true
 # featured-image value can be one objectid for a photo object in this collection, a relative path to an image in this project, or a full url to any image. If left blank, no featured image will appear at top of About page.
-about-featured-image: bird_002
+about-featured-image: img_2018663013
 # set background-position for featured image, "center", "top", "bottom"
 position: bottom
 # major heading to display over featured image
